@@ -1,5 +1,8 @@
 # Gestion de ressources `qres`
+## Commandes génériques
+Les commandes génériques doivent permettre de manipuler des ressources sans aucune connaissances préalables des structures de données et de l'API. On accède aux ressources directement par leurs URLs.
 
+### `show`
 ```
 GET /articles/1 HTTP/1.1
 Accept: application/vnd.api+json
@@ -35,5 +38,8 @@ $ qget article 123 --raw
 $ qget article 123
 <articles:123>
 $ qget article 123 title
-
 ```
+
+### `create`
+### `update`
+### `destroy`
