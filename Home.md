@@ -1,20 +1,28 @@
 ```
-GET www.example.com/articles/123
+GET /articles/1 HTTP/1.1
+Accept: application/vnd.api+json
 ```
 ```json
+HTTP/1.1 200 OK
+Content-Type: application/vnd.api+json
+
 {
+  "links": {
+    "self": "http://example.com/articles/1"
+  },
   "data": {
-      "type": "articles",
-      "id": "123",
-      "attributes": {
-        "author": "tilapin",
-        "body": "Today I went to the grocery store ...",
-	"title": "My first article"
+    "type": "articles",
+    "id": "1",
+    "attributes": {
+      "title": "JSON API paints my bikeshed!"
+    },
+    "relationships": {
+      "author": {
+        "links": {
+          "related": "http://example.com/articles/1/author"
+        }
       }
     }
-  },
-  "links": {
-    "self": "http://example.com/articles/123"
   }
 }
 ```
