@@ -1,3 +1,5 @@
+# Gestion de ressources `qres`
+
 ```
 GET /articles/1 HTTP/1.1
 Accept: application/vnd.api+json
@@ -27,7 +29,7 @@ Content-Type: application/vnd.api+json
 }
 ```
 
-```zsh
+```bash
 $ qget article 123 --raw
 {"data":{"type":"articles","id":"123","attributes":{"title":"Myfirstarticle","body":"TodayIwenttothegrocerystore...","author":"tilapin"}}},"links":{"self":"http://example.com/articles/123"}}
 $ qget article 123
