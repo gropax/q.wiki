@@ -3,9 +3,18 @@ GET /articles/123
 ```
 ```json
 {
-  "id": 123,
-  "title": "My first article",
-  "body": "Today I went to the grocery store ...",
-  "author": "tilapin"
+  "data": {
+      "type": "articles",
+      "id": "123",
+      "attributes": {
+        "author": "tilapin",
+        "body": "Today I went to the grocery store ...",
+	"title": "My first article"
+      }
+    }
+  },
+  "links": {
+    "self": "http://example.com/articles/123"
+  }
 }
 ```
