@@ -4,7 +4,7 @@ Les commandes génériques doivent permettre de manipuler des ressources sans au
 
 ### `show`
 ```
-GET /articles/1 HTTP/1.1
+GET http://example.com/articles/1 HTTP/1.1
 Accept: application/vnd.api+json
 ```
 ```json
@@ -30,6 +30,9 @@ Content-Type: application/vnd.api+json
     }
   }
 }
+```
+```bash
+$ qget http://example.com/articles/1
 ```
 
 ```bash
