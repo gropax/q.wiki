@@ -35,6 +35,12 @@ Content-Type: application/vnd.api+json
 $ qget http://example.com/articles/1
 ```
 
+### `create`
+### `update`
+### `destroy`
+
+## Configuration de ressources
+
 ```bash
 $ qget article 123 --raw
 {"data":{"type":"articles","id":"123","attributes":{"title":"Myfirstarticle","body":"TodayIwenttothegrocerystore...","author":"tilapin"}}},"links":{"self":"http://example.com/articles/123"}}
@@ -42,7 +48,3 @@ $ qget article 123
 <articles:123>
 $ qget article 123 title
 ```
-
-### `create`
-### `update`
-### `destroy`
